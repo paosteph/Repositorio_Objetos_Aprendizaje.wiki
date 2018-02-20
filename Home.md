@@ -19,5 +19,11 @@ Estudiar los Objetos de Aprendizaje, para determinar sus partes componentes y la
 
 ## Manuales de instalacion
 
-Se encuentran adjuntos en los documentos del presente repositorio 
-[Repositorio de Objetos de Aprendizaje](https://github.com/paosteph/Repositorio_Objetos_Aprendizaje.git)
+[manual de usuario:](https://github.com/paosteph/Repositorio_Objetos_Aprendizaje/blob/master/informeFinal2018.docx)
+
+#Manual de Instalación en local
+
+[Link de manual:](https://github.com/paosteph/Repositorio_Objetos_Aprendizaje/blob/master/Manual%20de%20instalacion%20local.docx)
+
+[Enlace al sitio web:](https://repositorio-objetos-aprendizaje-csarzosa.c9users.io/)
+
