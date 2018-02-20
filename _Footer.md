@@ -1,4 +1,4 @@
 # Realizado por:
               Graciela Moreno
               Paola Guamani
-              Gabriel Gualoto
+              Gabriel Macias
